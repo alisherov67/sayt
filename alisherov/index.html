@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IT CENTER - Andijondagi zamonaviy IT o'quv markazi. Web dasturlash, Python va kompyuter savodxonligi kurslari.">
+    <title>IT CENTER</title>
+    <link rel="stylesheet" href="style.css">
+    <noscript>
+    <style>#preloader { display: none; }</style>
+    </noscript>
+</head>
+
+<body>
+
+        <div id="preloader">
+        <div class="preloader-box">
+            <pre id="preloaderText"></pre>
+            <div class="preloader-bar"><span id="preloaderBar"></span></div>
+        </div>
+    </div>
+
+    <canvas id="cursorTrail"></canvas>
+    <div class="cursor-dot"></div>
+
+  
+    <canvas id="cursorTrail"></canvas>
+    <div class="cursor-dot"></div>
+    
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h1 class="glitch" data-text="IT CENTER">IT CENTER</h1>
+            <ul>
+                <li><a href="#home">Bosh sahifa</a></li>
+                <li><a href="#about">Biz haqimizda</a></li>
+                <li><a href="#courses">Kurslar</a></li>
+                <li><a href="#contact">Bog'lanish</a></li>
+                <li><a href="#register">Ro'yxatdan o'tish</a></li>
+            </ul>
+            <button id="themeBtn" class="theme-btn">🌙</button>
+        </nav>
+    </header>
+
+<section id="home" class="hero">
+    <canvas id="heroParticles"></canvas>
+
+    <h2><span id="typedText">Kelajagingizni IT bilan yarating!</span><span class="typing-cursor">|</span></h2>
+
+    <p>Biz bilan zamonaviy kasblarni o'rganing va
+    muvaffaqiyat sari qadam tashlang.</p>
+    <a href="#courses" class="btn">Kurslarni ko'rish</a>
+    <!-- Kod muharriri oynasi -->
+    <div class="code-window">
+        <div class="code-bar">
+            <span class="win-dot red"></span>
+            <span class="win-dot yellow"></span>
+            <span class="win-dot green"></span>
+            <span class="code-title">main.py</span>
+        </div>
+
+        <div class="code-body">
+            <pre class="code-lines" id="codeLines" aria-hidden="true">1</pre>
+            <pre class="code-content"><code id="codeContent"></code><span class="code-caret"></span></pre>
+        </div>
+
+        <div class="code-output">
+            <div class="output-head">
+                <span>Natija</span>
+                <button type="button" id="runBtn" class="run-btn">▶ Ishga tushirish</button>
+            </div>
+            <pre id="codeOutput"></pre>
+        </div>
+    </div>
+</section>
+</section>
+
+    <!-- Biz haqimizda -->
+    <section id="about" class="about scroll-anim">
+        <h2>Biz haqimizda</h2>
+        <canvas id="matrixRain"></canvas>
+        <p>
+            IT CENTER — zamonaviy axborot texnologiyalarini
+            o'rgatuvchi o'quv markazi. Biz o'quvchilarga
+            dasturlash, web dizayn va kompyuter savodxonligini
+            o'rgatamiz.
+        </p>
+    </section>
+
+        <!-- Interaktiv terminal -->
+    <section id="terminal" class="terminal-section">
+        <h2>Terminalni sinab ko'ring</h2>
+        <p class="terminal-sub">Buyruq yozing yoki pastdagi tugmalardan birini bosing</p>
+
+        <div class="terminal-window scroll-anim" id="terminalWindow">
+            <div class="code-bar">
+                <span class="win-dot red"></span>
+                <span class="win-dot yellow"></span>
+                <span class="win-dot green"></span>
+                <span class="code-title">guest@itcenter: ~</span>
+            </div>
+
+            <div class="terminal-body" id="terminalBody">
+                <div id="terminalOutput"></div>
+                <div class="terminal-input-line">
+                    <span class="terminal-prompt">guest@itcenter:~$</span>
+                    <input type="text" id="terminalInput" autocomplete="off" autocapitalize="off"
+                           autocorrect="off" spellcheck="false" enterkeyhint="send"
+                           aria-label="Terminal buyrug'i">
+                </div>
+            </div>
+        </div>
+
+        <div class="terminal-chips" id="terminalChips">
+            <button type="button" data-cmd="help">help</button>
+            <button type="button" data-cmd="kurslar">kurslar</button>
+            <button type="button" data-cmd="vaqt">vaqt</button>
+            <button type="button" data-cmd="manzil">manzil</button>
+            <button type="button" data-cmd="telefon">telefon</button>
+            <button type="button" data-cmd="royxat">royxat</button>
+        </div>
+    </section>
+
+    <!-- Kurslar -->
+    <section id="courses" class="courses">
+        <h2>Bizning kurslar</h2>
+
+        <div class="course-container">
+
+            <div class="course scroll-anim" style="transition-delay: 0s;">
+                <h3>Web dasturlash</h3>
+                <p>HTML, CSS va JavaScript orqali sayt yaratishni o'rganing.</p>
+            </div>
+
+            <div class="course scroll-anim" style="transition-delay: 0.2s;">
+                <h3>Python dasturlash</h3>
+                <p>Python dasturlash tilini noldan o'rganing.</p>
+            </div>
+
+            <div class="course scroll-anim" style="transition-delay: 0.4s;">
+                <h3>Kompyuter savodxonligi</h3>
+                <p>Kompyuter bilan ishlash ko'nikmalarini egallang.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Ro'yxatdan o'tish -->
+    <section class="register-section" id="register">
+        <div class="register-container scroll-anim">
+
+            <h2>Ro'yxatdan o'tish</h2>
+            <p>IT CENTER kurslariga yozilish uchun formani to'ldiring</p>
+
+            <form class="register-form" id="registerForm">
+
+                <div class="input-group">
+                    <label>Ism va familiyangiz</label>
+                    <input type="text" name="ism" placeholder="Ismingizni kiriting" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Telefon raqamingiz</label>
+                    <input type="tel" name="telefon" id="phoneInput" placeholder="+998 90 123 45 67" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Yoshingiz</label>
+                    <input type="number" name="yosh" min="5" max="80" placeholder="Yoshingizni kiriting" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Kursni tanlang</label>
+                    <select name="kurs" required>
+                        <option value="">Kursni tanlang</option>
+                        <option>Web dasturlash</option>
+                        <option>Python dasturlash</option>
+                        <option>Kompyuter savodxonligi</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>O'qish vaqti</label>
+                    <select name="vaqt" required>
+                        <option value="">Vaqtni tanlang</option>
+                        <option>09:00 - 11:00</option>
+                        <option>13:00 - 15:00</option>
+                        <option>15:00 - 17:00</option>
+                        <option>17:00 - 19:00</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Qo'shimcha ma'lumot</label>
+                    <textarea name="izoh" placeholder="Qo'shimcha ma'lumot yozishingiz mumkin"></textarea>
+                </div>
+
+                <button type="submit" class="register-btn" id="submitBtn">
+                    Ro'yxatdan o'tish
+                </button>
+
+                <p id="formMessage" class="form-message"></p>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- Bog'lanish -->
+    <section id="contact" class="contact scroll-anim">
+        <h2>Biz bilan bog'laning</h2>
+        <p>Telefon: +998 93 873 33 87</p>
+        <p>Manzil: Andijon shahri</p>
+        <p>Email: azzokhiralisherov@gmail.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 IT CENTER. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+        <!-- Suzuvchi Telegram tugmasi -->
+    <a href="https://t.me/SIZNING_USERNAME" class="tg-float" target="_blank" rel="noopener"
+       aria-label="Telegramda yozish" data-label="Telegramda yozing">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+            <path d="M9.78 18.65L10.06 14.42L17.74 7.5C18.08 7.19 17.67 7.04 17.22 7.31L7.74 13.3L3.64 12C2.76 11.75 2.75 11.14 3.84 10.7L19.81 4.54C20.54 4.21 21.24 4.72 20.96 5.84L18.24 18.65C18.05 19.56 17.5 19.78 16.74 19.36L12.6 16.3L10.61 18.23C10.38 18.46 10.19 18.65 9.78 18.65Z"/>
+        </svg>
+    </a>
+
+    <!-- Tepaga qaytish tugmasi -->
+    <button id="toTopBtn" class="to-top" aria-label="Tepaga qaytish">↑</button>
+
+    <script src="script.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
